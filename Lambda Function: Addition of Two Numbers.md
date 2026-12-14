@@ -1,54 +1,29 @@
-# Looping(Patterns)-Pascal's Triangle Generator in Python
-
-This project demonstrates a simple Python program to generate **Pascalâ€™s Triangle**, where the number of rows is provided by the user.
-
----
+# Lambda Function in Python: Addition of Two Numbers
 
 ## Aim
-
-To write a Python program that generates **Pascal's Triangle** using numbers. The number of rows is accepted from the user.
-
----
+To write a Python program that defines a **lambda function** which takes two arguments `a` and `b`, and returns their sum.
 
 ## Algorithm
-
-1. Start the program.
-2. Input the number of rows from the user.
-3. Loop from 0 to the number of rows.
-4. For each row:
-   - Print appropriate spaces to shape the triangle.
-   - Compute values using the formula:  
-     \[
-     C(n, k) = \frac{n!}{k!(n-k)!}
-     \]
-5. Print all rows of Pascalâ€™s Triangle.
-6. End the program.
-
----
+1. Get two integer inputs from the user.
+2. Use a **lambda function** to define a function `f` that returns `a + b`.
+3. Call the function with the user inputs and print the result.
 
 ## Program
 
 ```python
-import math
-
-rows = int(input("Enter number of rows: "))
-for n in range(rows):
-    print(" " * (rows - n - 1), end="")
-    for k in range(n + 1):
-        print(math.comb(n, k), end=" ")
-    print()
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+f = lambda a, b: a + b
+print("Sum:", f(a, b))
 ```
 
-## Sample Output
+## Output
 
 ```
-Enter number of rows: 5
-    1 
-   1 1 
-  1 2 1 
- 1 3 3 1 
-1 4 6 4 1 
+Enter first number: 12
+Enter second number: 8
+Sum: 20
 ```
 
 ## Result
-Thus, the Python program to generate Pascal's Triangle for a given number of rows was executed successfully and the output was verified.
+Thus, the Python program to add two numbers using a lambda function was executed successfully and the output was verified.
